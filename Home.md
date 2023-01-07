@@ -37,7 +37,9 @@ The containers are actually deployed on these nodes and are managed by the Maste
 It acts as a proxy, with which services are consumed in the browser. We can map the service IP address to the meaningful domain name.
 
 ### Secrete and Config:
-The __config__ is used to store the properties like DB UR. The config is stored in the Master node. The __Secret__ is used to set the sensitive information like DB credentials. By default Secrete values are base64 encoded, and they are not encrypted. A third-party plugin can be associated with Kubernetes to encrypt the values.
+The __config__ is used to store the properties like DB UR. The config is stored in the Master node. 
+
+The __Secret__ is used to set the sensitive information like DB credentials. By default Secrete values are base64 encoded, and they are not encrypted. A third-party plugin can be associated with Kubernetes to encrypt the values.
 
 
 
