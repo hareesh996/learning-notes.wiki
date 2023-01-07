@@ -32,6 +32,7 @@ The containers are actually deployed on these nodes and are managed by the Maste
 * A service is attached to the Pod, that helps to keep the communication between the Pod does not lose if the pod is re-created.
 * Each pod is associated with the Service, and if the Pod is re-created then it gets the same service.
 * Each service has its own IP address and Port.
+* Service also acts as Load balancer.
 
 ### Ingress:
 It acts as a proxy, with which services are consumed in the browser. We can map the service IP address to the meaningful domain name.
@@ -39,7 +40,12 @@ It acts as a proxy, with which services are consumed in the browser. We can map 
 ### Secrete and Config:
 The __config__ is used to store the properties like DB UR. The config is stored in the Master node. 
 
-The __Secret__ is used to set the sensitive information like DB credentials. By default Secrete values are base64 encoded, and they are not encrypted. A third-party plugin can be associated with Kubernetes to encrypt the values.
+The __secret__ is used to set the sensitive information like DB credentials. By default, _secrete_ values are base64 encoded, and they are not encrypted. A third-party plugin can be associated with Kubernetes to encrypt the values.
+
+### Volumes
+The _storage_ is attached to the _Pod_, to retain the state of the application. The storage can be _local_ or _remote_ machine. For example, _DB_ Pod.
+
+
 
 
 
