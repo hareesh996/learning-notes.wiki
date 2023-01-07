@@ -10,7 +10,7 @@
 * Disaster recovery - back and restore
 
 ## Master Server 
-* It hosts the 
+It hosts the 
 * API Server 
 * Controller Manager
 * Scheduler
