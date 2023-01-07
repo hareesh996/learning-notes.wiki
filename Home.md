@@ -1,0 +1,40 @@
+## Introduction
+* Kubernetes is an orchestration tool for managing Containerized applications.
+* It's open-source and built by Google.
+* It can manage, on-premise, cloud, and hybrid servers for deployment.
+* Because of Microservices, containerization usage has increased.
+
+## Features:
+* High Availability or no downtime
+* Scalability or high performance
+* Disaster recovery - back and restore
+
+## Master Server 
+* It hosts the 
+* API Server 
+* Controller Manager
+* Scheduler
+* etcd = Kubernetes backing store.
+* Virtual Network with which nodes communicate: Worker nodes are a higher workload, much bigger, and more resources.
+
+` We should have a backup node for the Master in the production. As its critical node, that manages other nodes. `
+
+## Worker Node:
+The containers are actually deployed on these nodes and are managed by the Master server.
+
+## Kubernetes components:
+
+### Pod
+* Its abstraction over Container, where actually the containers are deployed. Each pod should run only one container, which is recommended. But we can run small units of containers if it has to run along with the main container.
+* Each pod gets its own unique IP address on creation. On each recreation of the Pod, Pod gets a new IP address.
+	
+## Service: 
+* A service is attached to the Pod, that helps to keep the communication between the Pod does not lose if the pod is re-created.
+* Each pod is associated with the Service, and if the Pod is re-created then it gets the same service.
+* Each service has its own IP address and Port.
+
+### Ingress:
+It acts as a proxy, with which services are consumed in the browser. We can map the service IP address to the meaningful domain name.
+
+### Ingress and Config:
+
