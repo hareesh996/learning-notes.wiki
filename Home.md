@@ -32,7 +32,7 @@ The containers are actually deployed on these nodes and are managed by the Maste
 * A service is attached to the Pod, that helps to keep the communication between the Pod does not lose if the pod is re-created.
 * Each pod is associated with the Service, and if the Pod is re-created then it gets the same service.
 * Each service has its own IP address and Port.
-* Service also acts as Load balancer.
+* Service also acts as a Load balancer.
 
 ### Ingress:
 It acts as a proxy, with which services are consumed in the browser. We can map the service IP address to the meaningful domain name.
@@ -45,6 +45,11 @@ The __secret__ is used to set the sensitive information like DB credentials. By 
 ### Volumes
 The _storage_ is attached to the _Pod_, to retain the state of the application. The storage can be _local_ or _remote_ machine. For example, _DB_ Pod.
 
+### Deployment
+This component helps to replicate the pods without much effort, we just have to provide the configuration like how many pods to replicate.
+
+### STATEFULSET
+This service is meant for the State's full applications, like databases. Elastic, MySQL and MongoDB are deployed using the _STATEFULSET_ component. But Deploying StatefulSet is not easy. DB is often hosted outside of the Kubernetes cluster.
 
 
 
