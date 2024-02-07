@@ -54,4 +54,4 @@ When the const function is nearer value J(w,b), the prediction of the output (y^
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/3d3685e6-ec61-4560-9e39-f062486f1f72)
 
- 
+ If the cost function value is small that means the value of the w, b fits the training set well. So prediction of the output label would effective.
