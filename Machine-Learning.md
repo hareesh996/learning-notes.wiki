@@ -71,6 +71,12 @@ J(w,b) is near a local minimum value,
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/8b746f1f-df3b-424f-8f67-7b100e93c61c)
 
- 
 `Note: Can reach minimum value without decreasing the learning rate _alpha_`
 
+The overall summary of the functions is depicted below,
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/73409242-3b50-4714-be71-cdba8fdd852d)
+
+The gradient descent process of determining the values is called as 'Batch' gradient descent. Because, for each step the whole training set is applied to determine the new next steps.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/108880d0-b4a1-48dd-9bbc-08917a7598b8)
