@@ -51,4 +51,7 @@ To find w, b cost function is used. For linear regression Squared error cost fun
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/826eaf90-f82e-4719-b1ec-1fac8c8fc0ae)
 
 When the const function is nearer value J(w,b), the prediction of the output (y^) is better.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/3d3685e6-ec61-4560-9e39-f062486f1f72)
+
  
