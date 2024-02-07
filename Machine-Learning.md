@@ -19,5 +19,8 @@ In supervised learning, the training set consists of the input and expected outp
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/1e9e4a14-5ea8-45f8-89d4-1de71f7d1418)
 
-**Classification**: 
+**Classification**: Predict a category from a small number of possible outputs.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/3a972443-4899-43a5-bfa3-60caa9f16beb)
+
+
  
