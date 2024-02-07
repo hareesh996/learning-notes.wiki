@@ -35,4 +35,8 @@ Data only comes from the input as x but does not output the labels y. Algorithm 
 
 3. **Dimensionality reduction**: Compress data using fewer numbers.
 
+## Linear Regression:
+
+Predicting the number using the slope online on the graph an example is as below. This supervised learning, because we are providing the right answers and then predicting the value for a input (x)
+
  
