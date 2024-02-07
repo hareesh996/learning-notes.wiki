@@ -24,11 +24,15 @@ In supervised learning, the training set consists of the input and expected outp
 
 # UnSupervised learning
 
-Unsupervised learning find something the interesting in the _unlabeled_ data. 
+Unsupervised learning finds something interesting in the _unlabeled_ data. 
+Data only comes from the input as x but does not output the labels y. Algorithm has to find the structure in the data.
 
-**Clustering** Trys to automatically group the data into a clusters.
+1. **Clustering**: Trys to automatically group the data into a clusters. Group similar data together.
+
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/f96e5a54-199d-4d8c-ba15-cf6b96771199)
 
+2. **Anomaly Detection**: Find unusual data points.
 
+3. **Dimensionality reduction**: Compress data using fewer numbers.
 
  
