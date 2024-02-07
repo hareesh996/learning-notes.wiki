@@ -38,7 +38,6 @@ Data only comes from the input as x but does not output the labels y. Algorithm 
 # Linear Regression:
 
 Predicting the number using the slope online on the graph an example is as below. This supervised learning, because we are providing the right answers and then predicting the value for a input (x)
-![image](https://github.com/hareesh996/learning-notes/assets/10321830/5200b196-6e15-4d44-ab61-5da28fe1d97d)
 
 `f(x) = wx + b` - Linear regression with one variable - _Univariate_ linear regression.
 
