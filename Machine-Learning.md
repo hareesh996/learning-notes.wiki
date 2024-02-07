@@ -58,7 +58,9 @@ When the const function is nearer value J(w,b), the prediction of the output (y^
 
 # Gradient Descent
 
-Gradient Descent function is used to determine the minimal value for the cost function.
-Below Gradient Descent functions are used to determine the values for the _w_, _b_ in a step manner. The values are calculated simultaneously. The _w_ and _b_ values help to reach the minimum error value for the cost function.
+* Gradient Descent function is used to determine the minimal value for the cost function.
+* Below Gradient Descent functions are used to determine the values for the _w_, _b_ in a step manner. The values are calculated simultaneously. The _w_ and _b_ values are calculated newly in step by step manner to reach the minimum error cost function value J(w,b). That means the calculation is continued for w, b until the convergence is reached for the J(w,b).
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/ca654a55-2f37-4b4d-9b52-6de74b921ce8)
+
+The value for the alpha is used to take a minimal step for both _w_ , _b_
