@@ -46,5 +46,9 @@ Find w, b:
 
 `Y^ is close to y(i) for all (x(i), y(i)).`
 
+To find w, b cost function is used. For linear regression Squared error cost function is used,
 
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/826eaf90-f82e-4719-b1ec-1fac8c8fc0ae)
+
+When the const function is nearer value J(w,b), the prediction of the output (y^) is better.
  
