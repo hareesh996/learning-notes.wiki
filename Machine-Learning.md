@@ -63,4 +63,11 @@ When the const function is nearer value J(w,b), the prediction of the output (y^
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/ca654a55-2f37-4b4d-9b52-6de74b921ce8)
 
-The value for the alpha is used to take a minimal step for both _w_ , _b_
+The value for the alpha is used to take a minimal step for both _w_ , _b_ .
+
+J(w,b) is near a local minimum value,
+ - Derivative values becomes smaller
+ - Update step become smaller
+ 
+`Note: Can reach minimum value without decreasing the learning rate _alpha_`
+
