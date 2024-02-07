@@ -35,7 +35,7 @@ Data only comes from the input as x but does not output the labels y. Algorithm 
 
 3. **Dimensionality reduction**: Compress data using fewer numbers.
 
-## Linear Regression:
+# Linear Regression:
 
 Predicting the number using the slope online on the graph an example is as below. This supervised learning, because we are providing the right answers and then predicting the value for a input (x)
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/5200b196-6e15-4d44-ab61-5da28fe1d97d)
@@ -56,7 +56,7 @@ When the const function is nearer value J(w,b), the prediction of the output (y^
 
  If the cost function value is small that means the value of the w, b fits the training set well. So prediction of the output label would effective.
 
-## Gradient Descent
+# Gradient Descent
 
 Gradient Descent function is used to determine the minimal value for the cost function.
 Below Gradient Descent functions are used to determine the values for the _w_, _b_ in a step manner. The values are calculated simultaneously. The _w_ and _b_ values help to reach the minimum error value for the cost function.
