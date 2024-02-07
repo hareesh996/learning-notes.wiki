@@ -55,3 +55,9 @@ When the const function is nearer value J(w,b), the prediction of the output (y^
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/3d3685e6-ec61-4560-9e39-f062486f1f72)
 
  If the cost function value is small that means the value of the w, b fits the training set well. So prediction of the output label would effective.
+
+## Gradient Descent
+
+Gradient Descent function is used to determine the minimal value for the cost function.
+Below Gradient Descent functions are used to determine the values for the _w_, _b_ in a step manner. The values are calculated simultaneously. The _w_ and _b_ values help to reach the minimum error value for the cost function.
+
