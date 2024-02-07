@@ -24,7 +24,9 @@ In supervised learning, the training set consists of the input and expected outp
 
 # UnSupervised learning
 
-Unsupervised learning find something the interesting in the _unlabeled_ data
+Unsupervised learning find something the interesting in the _unlabeled_ data. 
+
+**Clustering** Trys to automatically group the data into a clusters
 
 
  
