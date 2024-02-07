@@ -14,3 +14,6 @@ In supervised learning, the training set consists of the input and expected outp
 * Online Advertising
 * Self Driving Car
 * Visual Inspection
+
+**Regression**: Predict several infinitely many possible outputs.
+ 
