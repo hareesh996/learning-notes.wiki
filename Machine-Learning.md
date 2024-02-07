@@ -22,5 +22,9 @@ In supervised learning, the training set consists of the input and expected outp
 **Classification**: Predict a category from a small number of possible outputs.
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/3a972443-4899-43a5-bfa3-60caa9f16beb)
 
+# UnSupervised learning
+
+Unsupervised learning find something the interesting in the _unlabeled_ data
+
 
  
