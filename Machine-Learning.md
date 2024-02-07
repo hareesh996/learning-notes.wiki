@@ -15,5 +15,9 @@ In supervised learning, the training set consists of the input and expected outp
 * Self Driving Car
 * Visual Inspection
 
-**Regression**: Predict several infinitely many possible outputs.
+**Regression**: Predict a output(number) from a several infinitely many possible outputs.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/1e9e4a14-5ea8-45f8-89d4-1de71f7d1418)
+
+**Classification**: 
  
