@@ -12,6 +12,8 @@ In supervised learning, the training set consists of the input and expected outp
 * Spam filtering
 * Audio Transcription (Speech Recognition)
 * Online Advertising
+***
+
 * Self Driving Car
 * Visual Inspection
 
@@ -101,18 +103,19 @@ Vectorization of the formula: Vectorization makes the expression simple and read
 
 Notations that are used during the development,
 
-Notation | Description | Python(if Applicable)
-a | Scalar, non bold | |
-**a** | Vector, bold | |
-**A** | Matrix bold capital | |
+| Notation | Description | Python(if Applicable) |
+|----------|-------------|-----------------------|
+| a | Scalar, non bold | |
+| **a** | Vector, bold | |
+| **A** | Matrix bold capital | |
 
 | Regression | Description | Python (if Applicable) |
-**X** | training matrix example | `X_training`|
-**y** | training example targets (vector) | `y_train`|
-**X**(i), **y**(i) | i'th training example | `X[i], y[i]` |
-m | number of training examples | `m`|
-n | number of features in each example | `n` |
-**w** | parameter: weight | `w`|
-b | parameter: bias | `b`|
-f <sub>w,b</sub> (X <sup>(i)</sup> ) | The result of the model evaluation at x <sup>(i)</sup> parameterized by **w**, **b** : **f <sub>w,b</sub> (X <sup>(i)</sup> )** - **w** **.** **X** <sup>(i)</sup> + b
-
+|------------|-------------|------------------------|
+| **X** | training matrix example | `X_training`|
+| **y** | training example targets (vector) | `y_train`|
+| **X**(i), **y**(i) | i'th training example | `X[i], y[i]` |
+| m | number of training examples | `m`|
+| n | number of features in each example | `n` |
+| **w** | parameter: weight | `w`|
+| b | parameter: bias | `b`|
+| ** f <sub>w,b</sub> (X <sup>(i)</sup> ** ) | The result of the model evaluation at x <sup>(i)</sup> parameterized by **w**, **b** : **f <sub>w,b</sub> (X <sup>(i)</sup> )** - **w** **.** **X** <sup>(i)</sup> + b |
