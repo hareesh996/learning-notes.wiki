@@ -90,11 +90,11 @@ Expressions for singular and multiple variables regression
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/dd50e90a-1606-4c15-a554-c93efa465abf)
 
-Vector representation of the multiple variables regression
+Vector representation of the multiple variable's regression
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/4170e0ef-7143-46b4-bb58-a37f92802071)
 
-Vectorization of the formula: Vectorization makes the expression simple and readable. NumPy uses the hardware API's to efficiently calculate the vectorization.
+Vectorization of the formula: Vectorization makes the expression simple and readable. _NumPy_ uses the hardware API's to efficiently calculate the vectorization.
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/930c5432-cd55-45b1-aadf-bb6279479f6a)
 
-
+`_NumPy_ Vectorization is faster than summation (calculating via for loop sum). `
