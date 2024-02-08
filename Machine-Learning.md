@@ -119,3 +119,22 @@ Notations that are used during the development,
 | **w** | parameter: weight | `w`|
 | b | parameter: bias | `b`|
 | ** f <sub>w,b</sub> (X <sup>(i)</sup> ** ) | The result of the model evaluation at x <sup>(i)</sup> parameterized by **w**, **b** : **f <sub>w,b</sub> (X <sup>(i)</sup> )** - **w** **.** **X** <sup>(i)</sup> + b |
+
+# Gradient Feature Scaling
+
+## Feature scaling
+The scaling is calculated using the max and min values, an example is as below
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/7193647c-f04a-406f-b309-00b7d48a18af)
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/20523992-cbd5-4986-9ea9-ac7708a8136b)
+
+
+## Mean normalization
+The expression considers subtracting each training sample with its mean value Example is 👍.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/ccad6241-949c-4a97-8c2c-62fc475835cd)
+
+## Z-scalar normalization
+In this normalization the standard deviation is being used. The expression is as below
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/4442de35-5e73-483c-aa8a-02f1a53f62e2)
+
