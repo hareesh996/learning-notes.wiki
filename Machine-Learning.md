@@ -150,5 +150,16 @@ In the below pic as you could see, when there is a problem with gradient descent
 Always start with smaller value for learning rate and then increase it continuously, till the value convergence. Choosing small value as well, will result in more number of iterations. Example on choosing the right learning right is discussed below,
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/57b3b8f7-cfc7-4eec-a03b-e19a950bf5de)
 
+## Feature engineering
+Feature engineering, a new feature is introduced either by transforming or combining the multiple original features. In the below example, a new feature x <sub>3</sub> is introduced.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/549cde66-8d95-43a4-b6e1-a4d38a068eb0)
+
+## Polynomial regression
+In this approach a new feature is introduced by powering up/square rooting the sample data. An example is depicted below.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/5bbcff3b-3764-498d-b6ca-d1267a1839a8)
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/9fbbaaae-55e7-4268-8836-d222b90179fa)
 
 
