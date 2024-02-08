@@ -79,3 +79,22 @@ The overall summary of the functions is depicted below,
 The gradient descent process of determining the values is called as 'Batch' gradient descent. Because, for each step the whole training set is applied to determine the new next steps.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/108880d0-b4a1-48dd-9bbc-08917a7598b8)
+
+# Linear Regression with Multiple variables
+
+The various notations that will be used in the Multiple variable linear regression is as below,
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/91fcc723-9601-4dba-a195-e1c7b24a9a93)
+
+Expressions for singular and multiple variables regression
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/dd50e90a-1606-4c15-a554-c93efa465abf)
+
+Vector representation of the multiple variables regression
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/4170e0ef-7143-46b4-bb58-a37f92802071)
+
+Vectorization of the formula: Vectorization makes the expression simple and readable. NumPy uses the hardware API's to efficiently calculate the vectorization.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/930c5432-cd55-45b1-aadf-bb6279479f6a)
+
+
