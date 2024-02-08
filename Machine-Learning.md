@@ -70,7 +70,7 @@ J(w,b) is near a local minimum value,
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/8b746f1f-df3b-424f-8f67-7b100e93c61c)
 
-`Note: Can reach minimum value without decreasing the learning rate _alpha_`
+`Note: Can reach minimum value without decreasing the learning rate alpha`
 
 The overall summary of the functions is depicted below,
 
