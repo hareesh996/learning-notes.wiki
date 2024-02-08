@@ -138,3 +138,17 @@ The expression considers subtracting each training sample with its mean value Ex
 In this normalization the standard deviation is being used. The expression is as below
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/4442de35-5e73-483c-aa8a-02f1a53f62e2)
 
+## Gradient Descent Convergence
+Determining the convergence for the gradient descent, that goal is to reach the minimum value.  The plot demonstrates the Gradient descent value against the number of iterations. As it depicted the gradient value converged at 300 iterations, thereafter the value did not change much.
+This will happen only if the Gradient is working correctly.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/8411e43d-be1b-42d7-9e33-38ab4ca15c17)
+
+## Choosing the learning rate
+In the below pic as you could see, when there is a problem with gradient descent calculation. That means there is bug in the implementation.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/094811a9-d7f3-4734-aaf6-c9cdbb55676a)
+
+Always start with smaller value for learning rate and then increase it continuously, till the value convergence. Choosing small value as well, will result in more number of iterations. Example on choosing the right learning right is discussed below,
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/57b3b8f7-cfc7-4eec-a03b-e19a950bf5de)
+
+
+
