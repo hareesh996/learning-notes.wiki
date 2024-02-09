@@ -11,3 +11,10 @@ If we attempt to apply the linear regression on the cases of classification, we 
 
 `The Logistic regression used in the classification, please note that this approach is nothing to do the linear regression. `
 
+The sigmoid(Logistic) function is depicted below along with formula. This function is extended by applying the linear regression, resulting in the Logistic regression.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/a3eda395-e708-4973-a028-27ebce36982c)
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/ebf53896-92c0-4f5d-8f5d-8b2f14942a6d)
+
+Interpreting the output of the logistic regression.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/286b3431-a37b-47c3-8338-0aa5cd44d21b)
