@@ -9,5 +9,5 @@ If we attempt to apply the linear regression on the cases of classification, we 
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/d4c3b774-28a9-4d49-ab82-cdc8e7e7117f)
 
-`The linguistic regression used in the classification, please note that this approach is nothing to do the linear regression. `
+`The Logistic regression used in the classification, please note that this approach is nothing to do the linear regression. `
 
