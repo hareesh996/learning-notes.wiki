@@ -53,3 +53,6 @@ if 𝑓𝐰, 𝑏(𝑥)>=0.5, predict 𝑦=1
  
 if 𝑓𝐰, 𝑏(𝑥)<0.5, predict 𝑦=0
 
+## Cost function
+
+
