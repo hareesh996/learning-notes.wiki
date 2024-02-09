@@ -2,6 +2,8 @@
 
 Neural network name is actually named considering the brain neural network. Our brain has network of Neural, where each Neural are processing the data and feeding to other Neural. The latest Machine learning Neural Network concept also based on this approach. 
 
-In the pic below, as you could see it is talking about a prediction of selling a T-shirt. There are two Neural here, first one takes set of feature inputs $(\overrightarrow{x} )$ that are fed , to derive another set of outputs $(\overrightarrow{a})$ , and these outputs are fed to the Final single Neural, that predicts the selling of T-shirt.
+In the pic below, as you could see it is talking about a prediction of selling a T-shirt. There are two Neural here, first one takes set of feature inputs $(\overrightarrow{x} )$ that are fed , to derive another set of outputs $(\overrightarrow{a})$ , and these outputs are fed to the Final single Neural, that predicts the selling of T-shirt. And also note that each Neural will have access to all the input variables, so for this reason the values are represented with _vectors_ .
+
+First layer is hidden layer. This is simple example, in the real application we will come across multiple hidden layers. 
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/f23ec02e-77b2-4053-85c7-1738b1b09c11)
