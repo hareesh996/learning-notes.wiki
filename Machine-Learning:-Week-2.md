@@ -83,3 +83,10 @@ And when 𝑦<sup>(𝑖)</sup>=1, the right-hand term is eliminated:
 𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),1) = (−(1)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>)) − (1−1)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>)) = −log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
 
 OK, with this new logistic loss function, a cost function can be produced that incorporates the loss from all the examples.
+
+## Gradient Descent
+
+We had seen the similar expression for the Linear regression as well, only difference that the expression for calculating the output label is different, as depicted below.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/3157fb33-87a5-48ea-bad8-f0fcd04ad4df)
+
