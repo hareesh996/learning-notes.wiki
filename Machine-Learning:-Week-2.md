@@ -1,5 +1,7 @@
 # Classification
-In classification, we group the data points into categories. Example is below and is called Binary classification, yes/no kind of classification (0/1).
+In classification, we group the data points into categories. Examples of classification problems are things like: identifying email as Spam or Not Spam or determining if a tumor is malignant or benign. In particular, these are examples of binary classification where there are two possible outcomes. Outcomes can be described in pairs of 'positive'/'negative' such as 'yes'/'no, 'true'/'false' or '1'/'0'.
+
+Plots of classification data sets often use symbols to indicate the outcome of an example. In the plots below, 'X' is used to represent the positive values while 'O' represents negative outcomes.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/5fc07674-c7df-4daa-a629-f7b0452fcd0a)
 
