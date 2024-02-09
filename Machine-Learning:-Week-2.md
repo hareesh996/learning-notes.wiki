@@ -59,20 +59,29 @@ if 𝑓𝐰, 𝑏(𝑥)<0.5, predict 𝑦=0
 Loss is a measure of the difference of a single example to its target value while the
 Cost is a measure of the losses over the training set.
 `
+
 Cost function expression derivation is as follows,
+
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/fed66278-e1ac-4328-b63f-14e89a179312)
 
 The loss function above can be rewritten to be easier to implement.
 
+```
 𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖))=(−𝑦(𝑖)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−𝑦(𝑖))log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
+```
  
 This is a rather formidable-looking equation. It is less daunting when you consider 𝑦(𝑖) can have only two values, 0 and 1. One can then consider the equation in two pieces:
+
 * when  𝑦(𝑖)=0, the left-hand term is eliminated:
 
+```
 𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),0)=(−(0)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−0)log(1−𝑓𝐰,𝑏(𝐱(𝑖)))=−log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
- 
+```
+
 * And when 𝑦(𝑖)=1, the right-hand term is eliminated:
 
+```
 𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),1)=(−(1)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−1)log(1−𝑓𝐰,𝑏(𝐱(𝑖)))=−log(𝑓𝐰,𝑏(𝐱(𝑖)))
- 
+```
+
 OK, with this new logistic loss function, a cost function can be produced that incorporates the loss from all the examples.
