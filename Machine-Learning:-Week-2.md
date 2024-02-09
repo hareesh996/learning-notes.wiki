@@ -25,41 +25,37 @@ Interpreting the output of the logistic regression.
 
 1. Suppose you'd like to train a logistic regression model on this data which has the form
 
-```
-  𝑓(𝑥)=𝑔(𝑤0𝑥0+𝑤1𝑥1+𝑏) where 𝑔(𝑧)=11+𝑒−𝑧 which is the sigmoid function
-```
+
+  𝑓(𝑥)=𝑔(𝑤0𝑥0+𝑤1𝑥1+𝑏) where 𝑔(𝑧)= 1 /1+𝑒<sup>−𝑧</sup> which is the sigmoid function
+
 
 2. Let's say that you trained the model and get the parameters as 𝑏 =−3, 𝑤0 =1, 𝑤1 =1 That is,
-```
-𝑓(𝑥)=𝑔(𝑥0+𝑥1−3)
-```
+
+
+   𝑓(𝑥)=𝑔(𝑥0+𝑥1−3)
+
+
 3. Let's try to understand what this trained model is predicting by plotting its decision boundary.
 
 #### Refresher on logistic regression and decision boundary
 
 4. Recall that for logistic regression, the model is represented as
   
-  ```
-    𝑓 <sub>𝐰,𝑏</sub> (𝐱(𝑖)) =𝑔(𝐰⋅𝐱(𝑖)+𝑏)
-  ```
-
+    𝑓<sub>𝐰,𝑏</sub>(𝐱(𝑖)) =𝑔(𝐰 . 𝐱<sup>(𝑖)</sup> + 𝑏)
+  
   1. where 𝑔(𝑧) is known as the sigmoid function and it maps all input values to values between 0 and 1: 
 
-    ``` 
-     𝑔(𝑧)= 1/1+𝑒 <sup>-z</sup>
-    ```
+     𝑔(𝑧)= 1/1+𝑒<sup>-z</sup>
 
   2. and 𝐰⋅𝐱 is the vector dot product:
 
-  ```
-   𝐰⋅𝐱= 𝑤0 𝑥0 + 𝑤1 𝑥1
-  ```
+   𝐰⋅𝐱 = 𝑤0 𝑥0 + 𝑤1 𝑥1
 
 5. We interpret the output of the model (𝑓𝐰, 𝑏(𝑥)) as the probability that 𝑦=1 given 𝐱 and parameterized by 𝐰 and 𝑏. Therefore, to get a final prediction (𝑦 = 0 or 𝑦 = 1) from the logistic regression model, we can use the following heuristic -
 
-if 𝑓𝐰, 𝑏(𝑥)>=0.5, predict 𝑦=1
+if 𝑓<sub>𝐰,𝑏</sub>(𝑥) >= 0.5, predict 𝑦=1
  
-if 𝑓𝐰, 𝑏(𝑥)<0.5, predict 𝑦=0
+if 𝑓<sub>𝐰,𝑏</sub>(𝑥) < 0.5, predict 𝑦=0
 
 ## Cost function
 
@@ -74,22 +70,18 @@ Cost function expression derivation is as follows,
 
 The loss function above can be rewritten to be easier to implement.
 
-```
-𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),𝑦(𝑖))=(−𝑦(𝑖)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−𝑦(𝑖))log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
-```
+𝑙𝑜𝑠𝑠(𝑓<sub>w,b</sub>(𝐱<sup>(𝑖)</sup>),𝑦<sup>(𝑖)</sup>)=(−𝑦<sup>(𝑖)</sup>log(𝑓<sub>w,b</sub>(𝐱<sup>(𝑖)</sup>))−(1−𝑦<sup>(𝑖)</sup>)log(1−𝑓<sub>w,b</sub>(𝐱<sup>(𝑖)</sup>))
  
 This is a rather formidable-looking equation. It is less daunting when you consider 𝑦(𝑖) can have only two values, 0 and 1. One can then consider the equation in two pieces:
 
-* when  𝑦(𝑖)=0, the left-hand term is eliminated:
+* when y<sup>(𝑖)</sup>=0, the left-hand term is eliminated:
+
+𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),0)=(−(0)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))−(1−0)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))=−log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
+
+* And when 𝑦<sup>(𝑖)</sup>=1, the right-hand term is eliminated:
 
 ```
-𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),0)=(−(0)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−0)log(1−𝑓𝐰,𝑏(𝐱(𝑖)))=−log(1−𝑓𝐰,𝑏(𝐱(𝑖)))
-```
-
-* And when 𝑦(𝑖)=1, the right-hand term is eliminated:
-
-```
-𝑙𝑜𝑠𝑠(𝑓𝐰,𝑏(𝐱(𝑖)),1)=(−(1)log(𝑓𝐰,𝑏(𝐱(𝑖)))−(1−1)log(1−𝑓𝐰,𝑏(𝐱(𝑖)))=−log(𝑓𝐰,𝑏(𝐱(𝑖)))
+𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),1)=(−(1)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))−(1−1)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))=−log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
 ```
 
 OK, with this new logistic loss function, a cost function can be produced that incorporates the loss from all the examples.
