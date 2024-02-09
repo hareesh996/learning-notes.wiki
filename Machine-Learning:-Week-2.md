@@ -35,18 +35,26 @@ Interpreting the output of the logistic regression.
 ```
 3. Let's try to understand what this trained model is predicting by plotting its decision boundary.
 
-### Refresher on logistic regression and decision boundary
+#### Refresher on logistic regression and decision boundary
 
 4. Recall that for logistic regression, the model is represented as
+  
+  ```
+    𝑓 <sub>𝐰,𝑏</sub> (𝐱(𝑖)) =𝑔(𝐰⋅𝐱(𝑖)+𝑏)
+  ```
 
-𝑓𝐰, 𝑏(𝐱(𝑖)) =𝑔(𝐰⋅𝐱(𝑖)+𝑏) (1) 
+  1. where 𝑔(𝑧) is known as the sigmoid function and it maps all input values to values between 0 and 1: 
 
-where 𝑔(𝑧) is known as the sigmoid function and it maps all input values to values between 0 and 1:
+    ``` 
+     𝑔(𝑧)= 1/1+𝑒 <sup>-z</sup>
+    ```
 
-𝑔(𝑧)=11+𝑒 − 𝑧(2) and 𝐰⋅𝐱 is the vector dot product:
+  2. and 𝐰⋅𝐱 is the vector dot product:
 
-𝐰⋅𝐱= 𝑤0 𝑥0 + 𝑤1 𝑥1
- 
+  ```
+   𝐰⋅𝐱= 𝑤0 𝑥0 + 𝑤1 𝑥1
+  ```
+
 5. We interpret the output of the model (𝑓𝐰, 𝑏(𝑥)) as the probability that 𝑦=1 given 𝐱 and parameterized by 𝐰 and 𝑏. Therefore, to get a final prediction (𝑦 = 0 or 𝑦 = 1) from the logistic regression model, we can use the following heuristic -
 
 if 𝑓𝐰, 𝑏(𝑥)>=0.5, predict 𝑦=1
