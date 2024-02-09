@@ -161,5 +161,3 @@ In this approach a new feature is introduced by powering up/square rooting the s
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/5bbcff3b-3764-498d-b6ca-d1267a1839a8)
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/9fbbaaae-55e7-4268-8836-d222b90179fa)
-
-
