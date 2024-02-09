@@ -1,6 +1,6 @@
 # Neural Network Intuition
 
-Neural network name is actually named considering the brain neural network. Our brain has network of Neural, where each Neural are processing the data and feeding to other Neural. The latest Machine learning Neural Network concept also based on this approach. 
+Neural network name is actually named considering the brain neural network. Our brain has network of Neural, where each Neural are processing the data and feeding to other Neural. The latest Machine learning Neural Network concept also based on this approach. Artificial neural networks use a very simplified mathematical model of what a biological neuron does.
 
 In the pic below, as you could see it is talking about a prediction of selling a T-shirt. There are two Neural here, first one takes set of feature inputs $(\overrightarrow{x} )$ that are fed, to derive another set of outputs $(\overrightarrow{a})$ , and these outputs are fed to the Final single Neural, that predicts the selling of T-shirt. And also note that each Neural will have access to all the input variables, so for this reason the values are represented with _vectors_.
 
