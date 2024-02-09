@@ -21,47 +21,35 @@ Interpreting the output of the logistic regression.
 
 ## How to compute the Sigmoid function?
 
-Logistic regression model
-Suppose you'd like to train a logistic regression model on this data which has the form
+### Logistic regression model
 
-𝑓(𝑥)=𝑔(𝑤0𝑥0+𝑤1𝑥1+𝑏)
-where 𝑔(𝑧)=11+𝑒−𝑧
-, which is the sigmoid function
+1. Suppose you'd like to train a logistic regression model on this data which has the form
 
-Let's say that you trained the model and get the parameters as 𝑏=−3,𝑤0=1,𝑤1=1
-. That is,
+```
+  𝑓(𝑥)=𝑔(𝑤0𝑥0+𝑤1𝑥1+𝑏) where 𝑔(𝑧)=11+𝑒−𝑧 which is the sigmoid function
+```
 
+2. Let's say that you trained the model and get the parameters as 𝑏 =−3, 𝑤0 =1, 𝑤1 =1 That is,
+```
 𝑓(𝑥)=𝑔(𝑥0+𝑥1−3)
-(You'll learn how to fit these parameters to the data further in the course)
+```
+3. Let's try to understand what this trained model is predicting by plotting its decision boundary.
 
-Let's try to understand what this trained model is predicting by plotting its decision boundary
+### Refresher on logistic regression and decision boundary
 
-Refresher on logistic regression and decision boundary
-Recall that for logistic regression, the model is represented as
+4. Recall that for logistic regression, the model is represented as
 
-𝑓𝐰,𝑏(𝐱(𝑖))=𝑔(𝐰⋅𝐱(𝑖)+𝑏)(1)
-where  𝑔(𝑧)
-  is known as the sigmoid function and it maps all input values to values between 0 and 1:
+𝑓𝐰, 𝑏(𝐱(𝑖)) =𝑔(𝐰⋅𝐱(𝑖)+𝑏) (1) 
 
-𝑔(𝑧)=11+𝑒−𝑧(2)
-and  𝐰⋅𝐱
-  is the vector dot product:
+where 𝑔(𝑧) is known as the sigmoid function and it maps all input values to values between 0 and 1:
 
-𝐰⋅𝐱=𝑤0𝑥0+𝑤1𝑥1
+𝑔(𝑧)=11+𝑒 − 𝑧(2) and 𝐰⋅𝐱 is the vector dot product:
+
+𝐰⋅𝐱= 𝑤0 𝑥0 + 𝑤1 𝑥1
  
-We interpret the output of the model ( 𝑓𝐰,𝑏(𝑥)
- ) as the probability that  𝑦=1
-  given  𝐱
-  and parameterized by  𝐰
-  and  𝑏
- .
+5. We interpret the output of the model (𝑓𝐰, 𝑏(𝑥)) as the probability that 𝑦=1 given 𝐱 and parameterized by 𝐰 and 𝑏. Therefore, to get a final prediction (𝑦 = 0 or 𝑦 = 1) from the logistic regression model, we can use the following heuristic -
 
-Therefore, to get a final prediction ( 𝑦=0
-  or  𝑦=1
- ) from the logistic regression model, we can use the following heuristic -
-if  𝑓𝐰,𝑏(𝑥)>=0.5
- , predict  𝑦=1
+if 𝑓𝐰, 𝑏(𝑥)>=0.5, predict 𝑦=1
  
-if  𝑓𝐰,𝑏(𝑥)<0.5
- , predict  𝑦=0
+if 𝑓𝐰, 𝑏(𝑥)<0.5, predict 𝑦=0
 
