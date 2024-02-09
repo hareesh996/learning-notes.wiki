@@ -74,14 +74,12 @@ The loss function above can be rewritten to be easier to implement.
  
 This is a rather formidable-looking equation. It is less daunting when you consider 𝑦(𝑖) can have only two values, 0 and 1. One can then consider the equation in two pieces:
 
-* when y<sup>(𝑖)</sup>=0, the left-hand term is eliminated:
+When y<sup>(𝑖)</sup>=0, the left-hand term is eliminated:
 
-𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),0)=(−(0)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))−(1−0)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))=−log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
+𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),0) = (−(0)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>)) − (1−0)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>)) = −log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
 
-* And when 𝑦<sup>(𝑖)</sup>=1, the right-hand term is eliminated:
+And when 𝑦<sup>(𝑖)</sup>=1, the right-hand term is eliminated:
 
-```
-𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),1)=(−(1)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))−(1−1)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))=−log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
-```
+𝑙𝑜𝑠𝑠(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>),1) = (−(1)log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>)) − (1−1)log(1−𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>)) = −log(𝑓<sub>𝐰,𝑏</sub>(𝐱<sup>(𝑖)</sup>))
 
 OK, with this new logistic loss function, a cost function can be produced that incorporates the loss from all the examples.
