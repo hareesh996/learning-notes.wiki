@@ -27,6 +27,19 @@ The input a<sup>[0]</sup> (x<sup>[0]</sup>) has temperature and amount of time r
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/ed443675-57dd-4e39-b0c7-9ee10a4e579c)
 
+The implementation with two layers implementation using the TensorFlow library is depicted below.
+
+1. Use the Dense layer and create each layer by providing the number of units and activation name.
+2. Create the model with Keras Sequential, that helps to create an interface among these created layers.
+3. Then apply the compile, that tells which type of cost function to be used for the model.
+4. Finally provide the training samples and call the _fit_ function.
+5. The resultant is ready now, to predict the new output labels for the give input.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/2771a7fd-66c0-4e93-966a-aa039f7b1f3e)
+
+
 ### Matrix multiplication
 
 The below example explains, how we can multiply matrix's (Vector[Single column matrix] multiplication).
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/eb72bcd8-4c6e-46a5-b877-6260d2a3fdf9)
