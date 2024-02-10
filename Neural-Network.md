@@ -13,6 +13,11 @@ An Example of the image recognition with Neural network is as below,
 
 ## Neural Network model
 
-Each layer value output and parameter labels are represented as superscript of square brackets. In the below example, the layer-1 parameters and output labels are represented with superscript of [1]. Same is applied to the layer-2 as well:
- 
-$(w \cdot \overrightarrow{a^[1]} + \overrightarrow{b<sup>[1]</sup>} )$
+Each layer value output and parameter labels are represented as superscript of square brackets. In the below example, the layer-1 parameters and output labels are represented with superscript of [1]. Same is applied to the layer-2 as well with superscript of [2].
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/40274e7b-51c2-4676-a720-860636c897db)
+
+The generalized notation in case of the classification algorithm (logistic regression) is as below,
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/6205298e-c9aa-4267-9738-36805b325f01)
+
+# Tensor Flow
