@@ -10,3 +10,7 @@ First layer is hidden layer. This is simple example in the real application we w
 
 An Example of the image recognition with Neural network is as below,
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/24c13d9e-5c81-4689-9fd6-cb3d9b63eaf3)
+
+## Neural Network model
+
+Each layer value output and parameter labels are represented as superscript of square brackets. In the below example, the layer-1 parameters and output labels are represented with superscript of [1]. Same is applied to the layer-2 as well --> $ w \cdot \overrightarrow{a}<sup>[1]</sup> + \overrightarrow{b}<sup>[1]</sup> $
