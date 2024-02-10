@@ -21,3 +21,12 @@ The generalized notation in case of the classification algorithm (logistic regre
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/6205298e-c9aa-4267-9738-36805b325f01)
 
 # Tensor Flow
+
+In below example, we are building Neural network that predicts whether coffee beans are roasted properly to have good coffee.
+The input a<sup>[0]</sup> (x<sup>[0]</sup>) has temperature and amount of time roasted. The final layer output outputs the Probability that coffee bean is roasted properly or not.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/ed443675-57dd-4e39-b0c7-9ee10a4e579c)
+
+### Matrix multiplication
+
+The below example explains, how we can multiply matrix's (Vector[Single column matrix] multiplication).
