@@ -15,4 +15,4 @@ An Example of the image recognition with Neural network is as below,
 
 Each layer value output and parameter labels are represented as superscript of square brackets. In the below example, the layer-1 parameters and output labels are represented with superscript of [1]. Same is applied to the layer-2 as well:
  
-$(w \cdot \overrightarrow{a}^[1] + \overrightarrow{b}^[1] )$
+$(w \cdot \overrightarrow{a^[1]} + \overrightarrow{b^[1]} )$
