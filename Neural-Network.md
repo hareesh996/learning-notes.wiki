@@ -52,3 +52,19 @@ Choosing the cost function based on the user cases,
 The final step gradient descent to derive the W<sub>i</sub>, b parameters
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/2147d16e-ee95-4f70-a4d5-15c0b0be29e8)
  
+## Activation functions
+
+Below are the most commonly used activation functions,
+
+1. Linear Regression Activation function
+2. Sigmoid (Binary classification) Activation function
+3. Rectified Linear Unit (ReLu) Activation function.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/8f7e8625-15b8-4e51-b697-f756d2d92d6b)
+
+### Choosing the Activation Summary:
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/f48c74b0-4f17-401e-814d-b91fe368f44d)
+
+when we use hidden the linear regression model, then in general whole neural network can be put it as single neural itself. So its always better to with ReLU in general, majority of the ML developers use ReLu.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/ecc22b66-0073-46fb-8147-6d4a86a9ea56)
