@@ -37,9 +37,18 @@ The implementation with two layers implementation using the TensorFlow library i
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/2771a7fd-66c0-4e93-966a-aa039f7b1f3e)
 
-
 ### Matrix multiplication
 
 The below example explains, how we can multiply matrix's (Vector[Single column matrix] multiplication).
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/eb72bcd8-4c6e-46a5-b877-6260d2a3fdf9)
+
+The detailed steps on the Tensor implementation is as below, 
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/d6683f44-dc54-4124-90a9-2637af8e0706)
+
+Choosing the cost function based on the user cases, 
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/197b9dc1-d63a-48ea-ad28-6c262b9e3a67)
+
+The final step gradient descent to derive the W<sub>i</sub>, b parameters
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/2147d16e-ee95-4f70-a4d5-15c0b0be29e8)
+ 
