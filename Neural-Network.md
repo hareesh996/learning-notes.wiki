@@ -77,13 +77,24 @@ The generalization is also put in the group, as well. As you see in the note, th
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/f4e5136b-4997-4059-9a59-433c15e96717)
 
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/a9f71cb0-da78-4e68-ac58-96e00c88996a)
+
 Similarly cost function computation is as below.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/c02982bc-638b-4181-a054-b42b69079153)
 
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/1b141e7f-86bb-4dc0-88fd-632212ba2f27)
+
 The highlighted pink color talks about the output expression of the Softmax regression. In the final, notice the logistic regression compared with Softmax. It includes all the output labels expression.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/c791b277-77a8-4e67-b5a1-73f0d869a1eb)
+
+
+### SparseCategorialCrossEntropy or CategoricalCrossEntropy
+
+TensorFlow has 2 potential formats for target values and the selection of the loss defines which is expected.
+* SparseCategorialCrossEntropy: We can use this cost function, when we are expecting multiple different output labels. Example if we are expecting 10 output numerical values then it should be 0 to 9.
+* CategoricalCrossEntropy: Expects the target value of an example to be on-hot encoded where the value at the target index is 1 while the other N-1 entries are zero. An example with 1- potential target values, where the target is 2 would be [0,0,1,0,0,0,0,0,0]/
 
 ## Numerical Roundoff Errors
 
@@ -111,9 +122,3 @@ MINST for both _Logistic_ and _Softmax_ are below. Notice the final output, its 
 An example of multi label classification outputs, where you want to predict whether a image has _Pedestrians_, -Car_ and a _Bus_. One way of development is to have three different machine algorithms, its not efficient way. Other way is using multi-class classification approach as discussed previously. Example is as below.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/76c7d675-934d-40ec-958a-00fe91590c86)
-
-The softmax function can be written:
-𝑎𝑗=𝑒𝑧𝑗∑𝑁𝑘=1𝑒𝑧𝑘(1)
-The output  𝐚
-  is a vector of length N, so for softmax regression, you could also write:
-𝐚(𝑥)=𝑃(𝑦=1|𝐱;𝐰,𝑏)⋮𝑃(𝑦=𝑁|𝐱;𝐰,𝑏)=1∑𝑁𝑘=1𝑒𝑧𝑘𝑒𝑧1⋮𝑒𝑧𝑁(2)
