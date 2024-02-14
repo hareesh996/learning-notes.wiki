@@ -68,3 +68,12 @@ Below are the most commonly used activation functions,
 
 when we use hidden the linear regression model, then in general whole neural network can be put it as single neural itself. So its always better to with ReLU in general, majority of the ML developers use ReLu.
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/ecc22b66-0073-46fb-8147-6d4a86a9ea56)
+
+### Multiple Classifications
+
+we had seen many examples on the 2 possible outputs values. In the example below for 2 possible outputs says that probability of y being _1_ is 0.71, so its left with 0.29 probability for the _0_ . Similarly, when there are multiple outcomes the probability is divided among the output probabilities. Sample examples includes the probability of the output label amount _1,2,3,4_
+The generalization is also put in the group, as well. As you see in the note, the total some finally becomes __1__ .
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/f4e5136b-4997-4059-9a59-433c15e96717)
+
+Similary cost function computation is as below.
