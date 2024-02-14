@@ -122,3 +122,26 @@ MINST for both _Logistic_ and _Softmax_ are below. Notice the final output, its 
 An example of multi label classification outputs, where you want to predict whether a image has _Pedestrians_, -Car_ and a _Bus_. One way of development is to have three different machine algorithms, its not efficient way. Other way is using multi-class classification approach as discussed previously. Example is as below.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/76c7d675-934d-40ec-958a-00fe91590c86)
+
+# Adam (Adoptive Moment Estimation)
+
+Adam Algorithm Intuition
+An algorithm that helps to monitor the _w_ and _b_ value oscillation, and keep these value going in right direction. An example below, If _w_ and _b_ are moving in same direction without any much oscillation, then increase the _\alpha value.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/81b071f4-cbbc-45a5-bc08-ae2edf595246)
+
+A code example is as below,
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/73ca381d-c6fd-487b-a28c-154f0795132f)
+
+# Convolutional Layer
+
+So far we were discussing where each neuran process or knows all the features. But in Convolution network, all the features are not fed to the Neuran instead a group of features are fed. In Below example, x<sub>1</sub> to x<sub>20</sub> are passed to first Neuran and is next set is passed is passed to next one, and so on.
+
+and in the second layer as we all the data is grouped and processed independently by each Neurans. Final output is processed by Sigmoid function, to predict the Heart disease.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/9f5269ea-e9a1-4e2d-a505-78ad9b3ccdea)
+
+
+
+
