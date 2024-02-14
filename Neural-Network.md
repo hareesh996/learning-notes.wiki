@@ -69,11 +69,51 @@ Below are the most commonly used activation functions,
 when we use hidden the linear regression model, then in general whole neural network can be put it as single neural itself. So its always better to with ReLU in general, majority of the ML developers use ReLu.
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/ecc22b66-0073-46fb-8147-6d4a86a9ea56)
 
-### Multiple Classifications
+# Multiple Classifications
 
-we had seen many examples on the 2 possible outputs values. In the example below for 2 possible outputs says that probability of y being _1_ is 0.71, so its left with 0.29 probability for the _0_ . Similarly, when there are multiple outcomes the probability is divided among the output probabilities. Sample examples includes the probability of the output label amount _1,2,3,4_
+we had seen many examples on the 2 possible outputs values. In the example below for 2 possible outputs says that probability of y being _1_ is 0.71, so its left with 0.29 probability for the _0_ . Similarly, when there are multiple outcomes the probability is divided among the output probabilities. In case of multiple output labels, Softmax regression is used. Sample examples includes the probability of the output label amount _1,2,3,4_
+
 The generalization is also put in the group, as well. As you see in the note, the total some finally becomes __1__ .
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/f4e5136b-4997-4059-9a59-433c15e96717)
 
-Similary cost function computation is as below.
+Similarly cost function computation is as below.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/c02982bc-638b-4181-a054-b42b69079153)
+
+The highlighted pink color talks about the output expression of the Softmax regression. In the final, notice the logistic regression compared with Softmax. It includes all the output labels expression.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/c791b277-77a8-4e67-b5a1-73f0d869a1eb)
+
+## Numerical Roundoff Errors
+
+When computing the numeric values, there could be loss of decimal values. 
+
+Example: even though both represents same expression, but the computed values are different due to the processor computation.
+
+$2/10000$ = 0.00002
+
+$(1+1/10000) - (1 - 1/10000)$ = 0.000199999978
+
+In order to avoid these kind of Round of errors, we can simplify it to be more accurate in the TensorFlow. The example implementation for the _Logistic regression_ is as follows. The same applied for the _softmax- as well. Make note that the cost function used for Softmax compared to the Logistic regression. But this is more needed for the _Softmax_, as we have the multiple output labels. As there lot of numerical sum division is involved for each computation.: 
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/b7c961b8-0849-48a9-961d-204c09224cda)
+
+Note that the final activation function is replaced with _linear_.
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/b13bf682-970d-4c7d-9392-3f703763ee7a)
+
+MINST for both _Logistic_ and _Softmax_ are below. Notice the final output, its not predicting a single value but multiple values.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/177d5dca-b398-46fb-aeb3-6e9df12209e0)
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/1697bdd0-702a-4170-89ff-5a87014a5169)
+
+An example of multi label classification outputs, where you want to predict whether a image has _Pedestrians_, -Car_ and a _Bus_. One way of development is to have three different machine algorithms, its not efficient way. Other way is using multi-class classification approach as discussed previously. Example is as below.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/76c7d675-934d-40ec-958a-00fe91590c86)
+
+The softmax function can be written:
+𝑎𝑗=𝑒𝑧𝑗∑𝑁𝑘=1𝑒𝑧𝑘(1)
+The output  𝐚
+  is a vector of length N, so for softmax regression, you could also write:
+𝐚(𝑥)=𝑃(𝑦=1|𝐱;𝐰,𝑏)⋮𝑃(𝑦=𝑁|𝐱;𝐰,𝑏)=1∑𝑁𝑘=1𝑒𝑧𝑘𝑒𝑧1⋮𝑒𝑧𝑁(2)
