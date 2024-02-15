@@ -158,3 +158,10 @@ $$
 
 This just says if you change the input to the function $J(w)$ by a little bit and the output changes by $k$ times that little bit, then the derivative of $J(w)$ is equal to $k$.
 
+# Back propagation using a computation graph
+
+Working through this lab will give you insight into a key algorithm used by most machine learning frameworks. Gradient descent requires the derivative of the cost with respect to each parameter in the network. Neural networks can have millions or even billions of parameters. The back propagation algorithm is used to compute those derivatives. Computation graphs are used to simplify the operation. 
+
+` A computation graph simplifies the computation of complex derivatives by breaking them into smaller steps. Let's see how this works. `
+
+
