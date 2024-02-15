@@ -142,6 +142,19 @@ and in the second layer as we all the data is grouped and processed independentl
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/9f5269ea-e9a1-4e2d-a505-78ad9b3ccdea)
 
+# Derivatives
 
+The derivative of a function defines how an output of the function changes where there is small change in input variable.
 
+Let's use the cost function $J(w)$ as an example. The cost $J$ is the output and $w$ is the input variable.  
+Let's give a 'small change' a name *epsilon* or $\epsilon$. We use these Greek letters because it is traditional in mathematics to use *epsilon*($\epsilon$) or *delta* ($\Delta$) to represent a small value. You can think of it as representing 0.001 or some other small value.  
+
+$$
+\begin{equation}
+\text{if } w \uparrow \epsilon \text{ causes }J(w) \uparrow \text{by }k \times \epsilon \text{ then}  \\
+\frac{\partial J(w)}{\partial w} = k \tag{1}
+\end{equation}
+$$
+
+This just says if you change the input to the function $J(w)$ by a little bit and the output changes by $k$ times that little bit, then the derivative of $J(w)$ is equal to $k$.
 
