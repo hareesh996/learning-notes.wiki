@@ -96,8 +96,8 @@ The function may
 1. Overfit the model (High variance)
 2. Underfit the model (High bias)
 
-In both cases, the prediction of the output will not be effective or error-prone. To fit the function into a generalized model, a regularization is applied to the cost function.
+In both cases, the prediction of the output will not be effective or error-prone. To fit the function into a generalized model, a regularization is applied to the cost function. Choosing the regularized parameter \lambda will benefit to fit the model in a generalized way. Choosing the high value will result in a flat line(in the case of linear regression). Choosing the low value will result in no-effect on the model.
 
-![image](https://github.com/hareesh996/learning-notes/assets/10321830/a62f061d-5dd8-4e96-826e-7f123c1dc05d)
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/751ce531-ce5c-42a4-96bd-4428cf8910c5)
 
 We also have tor choose the right input _features_ as well. The choosing of the features also effects the resultant.
