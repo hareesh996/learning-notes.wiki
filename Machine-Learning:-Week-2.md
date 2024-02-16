@@ -101,3 +101,10 @@ In both cases, the prediction of the output will not be effective or error-prone
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/751ce531-ce5c-42a4-96bd-4428cf8910c5)
 
 We also have tor choose the right input _features_ as well. The choosing of the features also effects the resultant.
+
+__ For linear regression __:
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/77a42c74-9b6d-4b28-b686-fd0605a7f035)
+
+__ For Logistic regression __:
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/a32edbe6-0625-426e-bbaf-492bfbfc1eba)
