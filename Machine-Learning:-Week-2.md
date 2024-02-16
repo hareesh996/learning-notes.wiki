@@ -100,3 +100,4 @@ In both cases, the prediction of the output will not be effective or error-prone
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/a62f061d-5dd8-4e96-826e-7f123c1dc05d)
 
+We also have tor choose the right input _features_ as well. The choosing of the features also effects the resultant.
