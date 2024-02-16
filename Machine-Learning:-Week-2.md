@@ -86,7 +86,17 @@ OK, with this new logistic loss function, a cost function can be produced that i
 
 ## Gradient Descent
 
-We had seen the similar expression for the Linear regression as well, only difference that the expression for calculating the output label is different, as depicted below.
+We had seen a similar expression for the Linear regression as well, the only difference is that the expression for calculating the output label is different, as depicted below.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/3157fb33-87a5-48ea-bad8-f0fcd04ad4df)
+
+# The problem of Overfitting
+
+The function may 
+1. Overfit the model (High variance)
+2. Underfit the model (High bias)
+
+In both cases, the prediction of the output will not be effective or error-prone. To fit the function into a generalized model, a regularization is applied to the cost function.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/a62f061d-5dd8-4e96-826e-7f123c1dc05d)
 
