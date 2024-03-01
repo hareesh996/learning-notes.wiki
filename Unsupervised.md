@@ -13,3 +13,14 @@ The below images depict, the initial point of the centroid, and finally reaching
 
 3. The final position of the centroids, by repeating the two steps we will arrive like below
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/89371b01-c63d-4872-a82a-cda1f3ad3b5e)
+
+### Algorithm
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/ec559219-fe0f-4419-b9a3-2f47096f6daf)
+
+### Optimization
+
+As usual, compared to other algorithms, the cost function is used to determine the right parameters for a centroid. The cost function  for a cluster.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/1729908b-266f-49c1-a437-8a4968c1f589)
+
