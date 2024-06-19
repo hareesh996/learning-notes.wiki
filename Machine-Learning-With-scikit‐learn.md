@@ -16,8 +16,14 @@ Data is standardized before the model training like example. In this example, va
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/5a1f565b-75c4-474e-a14f-8ff73479d834)
 
-Machine learning algorithm only deals with numbers. So, in case of the numerical data, we can do similar above proposed approach. 
+## Standardizing Data
 
-But for the categorical data, One-hot Encoding algorithm is used and is depicted for the Day names representation below,
+1. Machine learning algorithm only deals with numbers. So, in case of the numerical data, we can do similar above proposed approach. 
+2. But for the categorical data, One-hot Encoding algorithm is used and is depicted for the Day names representation below,
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/b0c5bcb9-0c40-4677-b451-4e211de5ec60)
-
+3. In case of natural text, the encoding of the text is called as **Emebeddings**. There are 3 kinds of embeddings mainly
+    - One-hot Encoding - But this will be problematic in case of long sentences or more corpus.
+    - Frequence based Encoding - This embedding comes with below two approaches
+         * Count: In this embedding, the each words are counted and represented as vector. But if the number of words the length of the vector increases and becomes more complex. In some times Bucket Count concept is being used, where one or words grouped within a bucket. And count is calculated against the bucket.
+         * TF-IDF (Total Frequence - Inverse Document Frequency): Mostly used approach for larger/medium range text length. This done using the Tensor tokenization. The wight for a word will be high in case if this word occurs more in a document, but rarely occurs in another document. Only problem is that context is not captured.
+     - Prediction based Encoding - This used in larger models like Neural Network Models.
