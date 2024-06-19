@@ -1,0 +1,13 @@
+# Pre-processing Data
+
+Traditional ML Models
+
+_Regression_: These are the mostly used regression models - Linear, Lasso, Ridge, SVR
+_Classification Models_: These are the mostly used models - Naive Bayes, SVMs, Decision Trees
+
+## General Terms
+Mean: The average of the continuous values.
+Mean variance: This tells how much every value is far away from the Mean (average) value. Its calculated by **subtracting each value with mean.** 
+Squared Mean variance: It's just **square of the Mean variance.**
+Variance: It measures how the values are spread across. Its value is calculated by dividing the **Mean Squared variance by (n-1)**, where n is number of values. Its also called _Barres Correction_
+Standard Deviation: This talks about how much values are jump around. Its **square root of the variance** .
