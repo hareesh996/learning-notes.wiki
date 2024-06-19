@@ -11,3 +11,7 @@ _Classification Models_: These are the mostly used models - Naive Bayes, SVMs, D
 * **Squared Mean variance**: It's just **square of the Mean variance.**
 * **Variance**: It measures how the values are spread across. Its value is calculated by dividing the **Mean Squared variance by (n-1)**, where n is number of values. It's also called _Barres Correction_
 * **Standard Deviation**: This talks about how much values are jump around. Its **square root of the variance** .
+
+Data is standardized before the model training like example. In this example, values are represented as 0, 1.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/5a1f565b-75c4-474e-a14f-8ff73479d834)
