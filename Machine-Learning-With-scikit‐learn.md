@@ -38,3 +38,8 @@ In this model, the value is predicted out of the continuous values.
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/13563b2b-7794-42fc-a729-e3c12a521185)
 
 * Regression Line is that line that represents the minimal variance of the residuals.
+
+## Measuring of the Regression Line Using R-squared
+
+* R-squared is calculated by dividing the variance of the fitted values residuals with variance of the actual values residuals.
+* The percentage of total variance explained by the regression. Usually, the higher the R-squared, the better the quality of the regression (upper bound is 100%).
