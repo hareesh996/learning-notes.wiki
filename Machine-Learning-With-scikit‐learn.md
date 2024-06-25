@@ -27,3 +27,14 @@ Data is standardized before the model training like example. In this example, va
          * Count: In this embedding, the each words are counted and represented as vector. But if the number of words the length of the vector increases and becomes more complex. In some times Bucket Count concept is being used, where one or words grouped within a bucket. And count is calculated against the bucket.
          * TF-IDF (Total Frequence - Inverse Document Frequency): Mostly used approach for larger/medium range text length. This done using the Tensor tokenization. The wight for a word will be high in case if this word occurs more in a document, but rarely occurs in another document. Only problem is that context is not captured.
      - Prediction based Encoding - This used in larger models like Neural Network Models.
+
+# Regression Model
+
+In this model, the value is predicted out of the continuous values.
+
+* **Minimizing Least Square Error**: Minimizing the Least Square error involves finding minimum sum of the squared length of each point from the Regression Line, which we also can call it as Minimizing the error.
+* **Residuals**: Residuals of a regression are the difference between **actual** and **fitted** values of the dependent variable.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/13563b2b-7794-42fc-a729-e3c12a521185)
+
+* Regression Line is that line that represents the minimal variance of the residuals.
