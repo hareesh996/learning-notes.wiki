@@ -5,3 +5,11 @@ pydantic is a 'data validation library' for the python.
 * Works with python type annotations. But rather than static type checking, the are actively used at runtime for data validation and conversion.
 * Provides built-in methods to serialize/deserialize models to/from JSON, disctionaries, stc.
 * LangChain leverages Pydantic to create JSON Scheme describing function.
+
+# Tagging
+
+* We have seen the LLM, given a function description, select arguments from the input text generate a structured output forming a function call.
+* More generally, the LLM can _evaluate_ the input text and generate structure output.
+
+![image](https://github.com/hareesh996/learning-notes/assets/10321830/03201aab-01cc-4613-8a63-e2150b63c298)
+
