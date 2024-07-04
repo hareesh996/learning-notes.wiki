@@ -20,3 +20,18 @@ pydantic is a 'data validation library' for the python.
     - Search tools
     - Math tools
     - SQL tools
+
+# Agent Basics
+
+## Agents
+* are a combination of LLMs and code
+* LLMs reason about what steps to take and call for actions.
+
+## Agent loop
+* Choose a tool to use
+* Observe the output of the tool
+* Repeat until a stopping condition is met
+
+## Stopping conditions can be:
+* LLM determinsed
+* Hardcoded rules
