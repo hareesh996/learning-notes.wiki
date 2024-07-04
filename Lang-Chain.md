@@ -13,3 +13,10 @@ pydantic is a 'data validation library' for the python.
 
 ![image](https://github.com/hareesh996/learning-notes/assets/10321830/03201aab-01cc-4613-8a63-e2150b63c298)
 
+# Tools and routing
+
+* functions and services an LLM can utilize to extend its capabilities are named "tools" in Langchain
+* LangChain has many tools available
+    - Search tools
+    - Math tools
+    - SQL tools
