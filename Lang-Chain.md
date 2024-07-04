@@ -33,5 +33,5 @@ pydantic is a 'data validation library' for the python.
 * Repeat until a stopping condition is met
 
 ## Stopping conditions can be:
-* LLM determinsed
+* LLM determined
 * Hardcoded rules
